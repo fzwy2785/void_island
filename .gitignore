@@ -1,0 +1,13 @@
+# Godot
+.godot/
+*.import
+export_presets.cfg
+exports/
+
+# Local asset pack (licensed for development use only, not redistributed)
+asset_pack/
+assets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
